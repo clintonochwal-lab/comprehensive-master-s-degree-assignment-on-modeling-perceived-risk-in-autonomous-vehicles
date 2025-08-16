@@ -1,0 +1,77 @@
+PCAD RISK ASSESSMENT MODEL - COMPREHENSIVE REPORT
+=================================================
+
+Model Parameters:
+- Time Horizon: 3.0 seconds
+- Safety Margin: 1.5
+- Reaction Time: 1.5 seconds
+- Max Deceleration: 8.0 m/s²
+
+Indicator Weights:
+- DRAC: 0.25
+- TTC: 0.20
+- THW: 0.15
+- Velocity: 0.15
+- Distance: 0.10
+- Acceleration: 0.15
+
+Scenario: Manual Braking
+------------------------
+Total Events: 27
+Processed Events: 27
+Mean Risk Level: 0.506 ± 0.033
+Maximum Risk Level: 0.655
+
+Risk Distribution:
+- Low: 0.0%
+- Moderate: 20.0%
+- High: 80.0%
+- Critical: 0.0%
+
+Subjective-Objective Correlation: 0.016 ± 0.209
+
+Scenario: Hard Braking
+------------------------
+Total Events: 27
+Processed Events: 27
+Mean Risk Level: 0.474 ± 0.034
+Maximum Risk Level: 0.594
+
+Risk Distribution:
+- Low: 0.0%
+- Moderate: 80.0%
+- High: 20.0%
+- Critical: 0.0%
+
+Subjective-Objective Correlation: 0.054 ± 0.084
+
+Scenario: Slow Vehicle Merging
+------------------------
+Total Events: 27
+Processed Events: 27
+Mean Risk Level: 0.496 ± 0.046
+Maximum Risk Level: 0.603
+
+Risk Distribution:
+- Low: 0.0%
+- Moderate: 60.0%
+- High: 40.0%
+- Critical: 0.0%
+
+Subjective-Objective Correlation: -0.019 ± 0.129
+
+Scenario: Lane Change
+------------------------
+Total Events: 24
+Processed Events: 24
+Mean Risk Level: 0.485 ± 0.042
+Maximum Risk Level: 0.610
+
+Risk Distribution:
+- Low: 0.0%
+- Moderate: 60.0%
+- High: 40.0%
+- Critical: 0.0%
+
+Subjective-Objective Correlation: -0.121 ± 0.097
+
